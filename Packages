@@ -1,0 +1,16 @@
+Package: com.user.ios18aio
+Version: 0.15.0
+Architecture: iphoneos-arm
+Maintainer: you
+Installed-Size: 3624
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.ToxBytes.ipados18aio_0.15.0_iphoneos-arm.deb
+Size: 1757544
+MD5sum: da3608e2e73397915d591fbc1ca6551e
+SHA1: 1d9822c160b2c9b6ad4a2098df4ffb3a93bee02e
+SHA256: 19a5074d9d286a88bf99b0d6463db464d5f8a33ca3fc829f57e22268a9c2588f
+Section: Tweaks
+Description: iOS 18 look-alike tweaks for iOS 8 (modular, toggle each in Settings)
+Author: you
+Name: iOS 18 AIO
+
